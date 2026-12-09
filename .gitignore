@@ -1,0 +1,29 @@
+node_modules
+dist
+/.amplify/
+*.local
+.secrets/
+.env*
+*.tsbuildinfo
+.next
+next-env.d.ts
+
+# Local, generated or not for publication
+.env
+.DS_Store
+.amplify/
+.aws/
+*.log
+logs/
+coverage/
+test-results/
+playwright-report/
+screenshots/
+*.tsbuildinfo
+"Checkout is back"
+Checkout is back
+*.pem
+*.key
+# Raw working notes with account identifiers; sanitized evidence lives in docs/
+.kiro/specs/release-recovery-lab/spike-bedrock-explain.md
+.kiro/specs/release-recovery-lab/amplify-skill-status.md
